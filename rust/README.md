@@ -7,7 +7,7 @@ The application's backups on a page of a [Halogen](https://github.com/halogenhq/
 The crate has no release yet, so add it to your application from its repository:
 
 ```shell
-cargo add halogen-backup --git https://github.com/halogenhq/halogen-backup --branch release/0.5 --branch release/0.5 --features database-postgres
+cargo add halogen-backup --git https://github.com/halogenhq/halogen-backup --branch release/0.5 --features database-postgres
 ```
 
 Enable the feature of your database's driver, and `s3` for a disk on S3. Install the driver's dump tool too, such as `pg_dump`, on the machine that runs the queue.
