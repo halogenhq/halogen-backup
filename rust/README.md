@@ -4,10 +4,10 @@ The application's backups on a page of a [Halogen](https://github.com/halogenhq/
 
 ## Installation
 
-The crate has no release yet, so add it to your application from its repository:
+The crate requires Halogen 0.5 on Laravel 0.4:
 
 ```shell
-cargo add halogen-backup --git https://github.com/halogenhq/halogen-backup --branch release/0.5 --features database-postgres
+cargo add halogen-backup --features database-postgres
 ```
 
 Enable the feature of your database's driver, and `s3` for a disk on S3. Install the driver's dump tool too, such as `pg_dump`, on the machine that runs the queue.
@@ -70,7 +70,7 @@ laravel-backup's [documentation](https://spatie.be/docs/laravel-backup-rust) has
 
 ## Languages
 
-The plugin speaks English and Vietnamese, from `lang/en.json` and `lang/vi.json`. An application can't give it another language yet, which waits on [laravel/rust-framework#1293](https://github.com/laravel/rust-framework/issues/1293).
+The plugin speaks English and Vietnamese, from `lang/en.json` and `lang/vi.json`. An application rewords the catalog, or gives it another locale, with the panel's `catalog_translations::<BackupText>(locale, json)`.
 
 ## Schedule the backups
 
@@ -102,8 +102,6 @@ DATABASE_URL=postgres://127.0.0.1/backup cargo test
 ```
 
 A download test serves a sparse archive of a tebibyte, and passes because the download streams it.
-
-crates.io trusts the `release` workflow once it has the crate, so publish the first version by hand with an API token, before its tag. Then name the repository, `release.yml` and the `release` environment as the crate's trusted publisher.
 
 ## License
 

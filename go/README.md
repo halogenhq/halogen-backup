@@ -1,13 +1,13 @@
 # halogen-backup
 
-The application's backups on a page of a [Halogen](https://github.com/halogenhq/halogen) panel, over Spatie's [laravel-backup for Go](https://spatie.be/docs/laravel-backup-go). Each monitored destination has a card that says what is wrong with it, and one list has the archives of all of them. **Back up now** makes a backup on the queue, and the page follows it to its end. The [repository's README](../README.md) says what the page does, who may see it and where the editions differ.
+The application's backups on a page of a [Halogen](https://github.com/halogenhq/halogen) panel, over Spatie's [laravel-backup for Go](https://spatie.be/docs/laravel-backup-go). Each monitored destination has a card that says what is wrong with it, and one list has the archives of all of them. **Back up now** makes a backup on the queue, and the page follows it to its end. The [repository's README](../README.md) says what the page does, who may see it and where the languages differ.
 
 ## Installation
 
-The module has no release yet. It requires Halogen 0.5.0, which is on Halogen's `release/0.5` until its release, and Laravel for Go 0.4. Add it at the commit of its own `release/0.5`, since `go get` takes no branch with a slash in its name:
+The module requires Halogen 0.5 on Laravel 0.4:
 
 ```shell
-go get "github.com/halogenhq/halogen-backup/go@$(git ls-remote https://github.com/halogenhq/halogen-backup release/0.5 | cut -f1)"
+go get github.com/halogenhq/halogen-backup/go@v0.1.0
 ```
 
 Install your database's dump tool too, such as `pg_dump`, on the machine that runs the queue.
@@ -80,7 +80,9 @@ With `--isolated` a scheduled backup and **Back up now** never run at once. `bac
 
 ## Compatibility
 
-The module has no release yet, since it requires a commit of Halogen, whose Go edition has none. Both follow once Halogen tags it.
+| github.com/halogenhq/halogen-backup/go | halogenhq.dev/halogen |
+|---|---|
+| v0.1 | v0.5 |
 
 ## Development
 
